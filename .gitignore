@@ -39,3 +39,5 @@ staticfiles/
 htmlcov/
 .tox/
 celerybeat-schedule
+
+.gitignore
